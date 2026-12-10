@@ -348,10 +348,9 @@ export const Navbar: React.FC<NavbarProps> = ({ currentPath, onNavigate }) => {
                   [
                     { label: 'Home', path: '/' },
                     { label: 'Projects', path: '/projects' },
-                    { label: 'Experience', path: '/experience' },
-                    { label: 'Blogs', path: '/blogs' },
-                    { label: 'Books', path: '/books' },
-                    { label: 'Favourites', path: '/favourites' },
+                    { label: 'LeetCode', path: '/leetcode' },
+                    { label: 'Resources', path: '/resources' },
+                    { label: 'Me', path: '/me' },
                   ] as { label: string; path: RoutePath }[]
                 ).map((item) => (
                   <a
