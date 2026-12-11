@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
 import { PROJECTS, TECH_STACK, TechCategory, WORK_EXPERIENCE } from '../data/portfolioData';
 import { ProjectCard } from '../components/ProjectCard';
+import { HorizontalProjects } from '../components/HorizontalProjects';
 import { GitHubActivity } from '../components/GitHubActivity';
 import { LeetCodeActivity } from '../components/LeetCodeActivity';
 import { ResourcesSection } from '../components/ResourcesSection';
@@ -571,23 +572,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
             }
           />
 
-          <div className="grid grid-cols-1 md:grid-cols-2 -mx-1 pt-3 pb-6 gap-5">
-            {PROJECTS.map((project, idx) => {
-              const gridBorders = [
-                'border-b border-dashed md:border-r border-[#272727] dark:border-neutral-200',
-                'border-b border-dashed md:border-l border-[#272727] dark:border-neutral-200',
-                'border-b border-dashed md:border-b-0 md:border-t md:border-r border-[#272727] dark:border-neutral-200',
-                'md:border-t md:border-l border-[#272727] dark:border-neutral-200 border-dashed',
-              ];
-              return (
-                <ProjectCard
-                  key={project.id}
-                  project={project}
-                  borderClassName={gridBorders[idx]}
-                />
-              );
-            })}
-          </div>
+          <HorizontalProjects />
         </motion.div>
 
         {/* Tech Stack
