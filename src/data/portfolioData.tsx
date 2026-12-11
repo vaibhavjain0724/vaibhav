@@ -53,6 +53,19 @@ export const PROJECTS: ProjectItem[] = [
     gradientClass: 'bg-linear-to-br from-white via-lime-400 to-slate-950',
     overlayType: 'orgwise',
   },
+  {
+    id: 'zinx',
+    title: 'Zinx',
+    tagline: 'Browser-based programming language & interpreter in vanilla JS.',
+    description:
+      '⚡ A small, browser-based programming language and tree-walking interpreter written in vanilla JavaScript. Features a syntax-highlighted editor, step-by-step execution, live token stream & AST inspector, and local code history.',
+    image: '',
+    liveUrl: 'https://vaibhavjain0724.github.io/zinx/',
+    githubUrl: 'https://github.com/vaibhavjain0724/zinx',
+    tags: ["JavaScript", "Lexer", "Parser", "AST", "Interpreter", "HTML/CSS"],
+    gradientClass: 'bg-linear-to-br from-white via-purple-400 to-slate-950',
+    overlayType: 'cvdecode',
+  },
 ];
 
 export type TechCategory = 'all' | 'frontend' | 'backend' | 'ai' | 'tools';

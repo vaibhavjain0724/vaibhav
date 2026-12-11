@@ -92,14 +92,11 @@ export const ProjectCard: React.FC<ProjectCardProps> = ({
                 : '-bottom-5 group-hover:-right-10 group-hover:-bottom-3'
             } transition-all duration-200 overflow-hidden shadow-xl`}
           >
-            <img
-              alt={project.title}
-              loading="lazy"
-              width={360}
-              height={400}
-              className="rounded-lg object-cover"
-              src={project.image}
-            />
+          <div className="absolute inset-0 flex items-center justify-center p-4">
+            <span className="font-instrument text-3xl sm:text-4xl text-white/90 drop-shadow-sm tracking-tight">
+              {project.title}
+            </span>
+          </div>
           </div>
         </div>
       </a>
