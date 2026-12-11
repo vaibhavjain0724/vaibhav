@@ -277,54 +277,6 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate }) => {
               </div>
             </div>
 
-            {/* Live Visitor Counter */}
-            <div className="flex shrink-0">
-              <div className="h-30 w-auto pr-7 pt-2">
-                <div className="flex gap-1 items-center text-neutral-600 dark:text-neutral-500 cursor-default overflow-hidden">
-                  <svg
-                    stroke="currentColor"
-                    fill="none"
-                    strokeWidth="2"
-                    viewBox="0 0 24 24"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    className="text-sm sm:text-base shrink-0"
-                    height="1em"
-                    width="1em"
-                  >
-                    <path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0" />
-                    <circle cx="12" cy="12" r="3" />
-                  </svg>
-                  <div className="relative h-4 sm:h-5 flex items-center justify-start min-w-[30px]">
-                    <AnimatePresence mode="wait">
-                      {viewCount === null ? (
-                        <motion.span
-                          key="loading"
-                          initial={{ opacity: 1, y: 0 }}
-                          animate={{ opacity: 1, y: 0 }}
-                          exit={{ opacity: 1, y: -5 }}
-                          transition={{ duration: 0.2 }}
-                          className="font-mono text-xs sm:text-[13px] animate-pulse"
-                        >
-                          0
-                        </motion.span>
-                      ) : (
-                        <motion.span
-                          key="loaded"
-                          initial={{ opacity: 0, y: 5, filter: 'blur(2px)' }}
-                          animate={{ opacity: 1, y: 0, filter: 'blur(0px)' }}
-                          exit={{ opacity: 0, y: -5 }}
-                          transition={{ duration: 0.35, ease: 'easeOut' }}
-                          className="font-mono text-xs sm:text-[13px]"
-                        >
-                          <AnimatedNumber to={viewCount} />
-                        </motion.span>
-                      )}
-                    </AnimatePresence>
-                  </div>
-                </div>
-              </div>
-            </div>
           </div>
         </motion.div>
 
